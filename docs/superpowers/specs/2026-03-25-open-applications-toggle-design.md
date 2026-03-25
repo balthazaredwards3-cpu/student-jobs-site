@@ -16,6 +16,7 @@ Add a "Still Open" toggle to the jobs filter panel. When active, it hides listin
 - **Toggle off (default):** all jobs shown regardless of deadline
 - **Toggle on:** show only jobs where `deadline === null` (rolling) or `new Date(deadline) >= today`
 - Rolling-deadline jobs are always treated as open
+- Jobs with a deadline of **today** are treated as open (deadline >= today at 00:00:00)
 - "Clear all" resets the toggle to off
 - The toggle is included in `hasActiveFilters` (shows "Clear all" button when active)
 
