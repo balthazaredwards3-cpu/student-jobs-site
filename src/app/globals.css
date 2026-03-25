@@ -84,6 +84,10 @@ body::after {
   from { opacity: 0; }
   to   { opacity: 1; }
 }
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
 
 .anim-fade-up  { animation: fadeUp 0.6s ease forwards; }
 .anim-fade-in  { animation: fadeIn 0.5s ease forwards; }
@@ -247,7 +251,7 @@ body::after {
 }
 
 /* ── How It Works: step connectors ───────────────────────── */
-@media (min-width: 720px) {
+@media (min-width: 840px) {
   .how-it-works-grid::after {
     content: '';
     position: absolute;
