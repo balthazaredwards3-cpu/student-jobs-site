@@ -228,7 +228,7 @@ export default async function HomePage() {
 
           <div className="how-it-works-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24, position: 'relative' }}>
             {[
-              { num: '01', title: 'Browse & Filter', desc: 'Search 50+ curated opportunities by industry, type, pay, and more. Every listing is vetted for student eligibility.', href: '/jobs', cta: 'Browse Jobs' },
+              { num: '01', title: 'Browse & Filter', desc: `Search ${stats.total}+ curated opportunities by industry, type, pay, and more. Every listing is vetted for student eligibility.`, href: '/jobs', cta: 'Browse Jobs' },
               { num: '02', title: 'Review Your Resume', desc: 'Paste your resume and get instant, detailed feedback across 6 sections — contact, experience, skills, and more.', href: '/resume', cta: 'Get Feedback' },
               { num: '03', title: 'Track Applications', desc: 'Save jobs and track each application through Saved → Applied → Interview → Offer. Never lose track of where you stand.', href: '/tracker', cta: 'My Tracker' },
             ].map((step, i) => (
