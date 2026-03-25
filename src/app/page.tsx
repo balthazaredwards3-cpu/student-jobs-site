@@ -110,15 +110,38 @@ export default async function HomePage() {
         {/* Stats strip */}
         <div className="anim-fade-up delay-4 stats-strip" style={{ display: 'flex', gap: 0, marginTop: 64, borderRadius: 14, overflow: 'hidden', border: '1px solid var(--border)', background: 'var(--cream-card)' }}>
           {[
-            { value: stats.total, label: 'Opportunities' },
-            { value: stats.internships, label: 'Internships' },
-            { value: stats.highSchoolFriendly, label: 'HS Friendly' },
-            { value: stats.paid, label: 'Paid Roles' },
-            { value: stats.remote, label: 'Remote' },
+            { value: stats.total,              label: 'Opportunities', accent: false },
+            { value: stats.internships,        label: 'Internships',   accent: false },
+            { value: stats.highSchoolFriendly, label: 'HS Friendly',   accent: true  },
+            { value: stats.paid,               label: 'Paid Roles',    accent: false },
+            { value: stats.remote,             label: 'Remote',        accent: false },
           ].map((s, i) => (
-            <div key={s.label} style={{ flex: 1, padding: '20px 16px', textAlign: 'center', borderLeft: i === 0 ? 'none' : '1px solid var(--border)' }}>
-              <div style={{ fontFamily: 'Fraunces, serif', fontWeight: 700, fontSize: '1.6rem', color: 'var(--charcoal)', letterSpacing: '-0.02em' }}>{s.value}</div>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', color: 'var(--sage)', letterSpacing: '0.06em', textTransform: 'uppercase', marginTop: 3 }}>{s.label}</div>
+            <div key={s.label} style={{
+              flex: 1,
+              padding: '20px 16px',
+              textAlign: 'center',
+              borderLeft: i === 0 ? 'none' : '1px solid var(--border)',
+              background: s.accent ? 'rgba(196,98,45,0.05)' : 'transparent',
+            }}>
+              <div style={{
+                fontFamily: 'Fraunces, serif',
+                fontWeight: 700,
+                fontSize: '1.6rem',
+                color: s.accent ? 'var(--terracotta)' : 'var(--charcoal)',
+                letterSpacing: '-0.02em',
+              }}>
+                {s.value}
+              </div>
+              <div style={{
+                fontFamily: 'DM Mono, monospace',
+                fontSize: '0.62rem',
+                color: s.accent ? 'var(--terracotta)' : 'var(--sage)',
+                letterSpacing: '0.06em',
+                textTransform: 'uppercase',
+                marginTop: 3,
+              }}>
+                {s.label}
+              </div>
             </div>
           ))}
         </div>
