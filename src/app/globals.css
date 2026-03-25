@@ -196,6 +196,27 @@ body::after {
 /* Divider */
 .divider { height: 1px; background: var(--border); width: 100%; }
 
+/* ── Mobile: Stats strip 3+2 ─────────────────────────── */
+@media (max-width: 640px) {
+  .stats-strip {
+    flex-wrap: wrap;
+  }
+  .stats-strip > * {
+    flex: 0 0 33.333%;
+    min-width: 0;
+    border-left: none !important;
+    border-top: 1px solid var(--border);
+  }
+  .stats-strip > *:nth-child(-n+3) {
+    border-top: none;
+  }
+  .stats-strip > *:nth-child(4),
+  .stats-strip > *:nth-child(5) {
+    flex: 0 0 50%;
+    border-top: 1px solid var(--border);
+  }
+}
+
 /* ── Mobile: Jobs layout ──────────────────────────────── */
 @media (max-width: 720px) {
   .jobs-layout {
