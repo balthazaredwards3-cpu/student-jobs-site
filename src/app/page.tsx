@@ -226,14 +226,14 @@ export default async function HomePage() {
             <h2 style={{ fontFamily: 'Fraunces, serif', fontWeight: 700, fontSize: '2rem', color: 'var(--charcoal)', letterSpacing: '-0.02em' }}>Three steps to your first role</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24 }}>
+          <div className="how-it-works-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24, position: 'relative' }}>
             {[
               { num: '01', title: 'Browse & Filter', desc: 'Search 50+ curated opportunities by industry, type, pay, and more. Every listing is vetted for student eligibility.', href: '/jobs', cta: 'Browse Jobs' },
               { num: '02', title: 'Review Your Resume', desc: 'Paste your resume and get instant, detailed feedback across 6 sections — contact, experience, skills, and more.', href: '/resume', cta: 'Get Feedback' },
               { num: '03', title: 'Track Applications', desc: 'Save jobs and track each application through Saved → Applied → Interview → Offer. Never lose track of where you stand.', href: '/tracker', cta: 'My Tracker' },
             ].map((step, i) => (
               <div key={step.num} className="card anim-fade-up" style={{ padding: '28px 26px', animationDelay: `${i * 0.12}s`, opacity: 0 }}>
-                <div style={{ fontFamily: 'Fraunces, serif', fontWeight: 700, fontSize: '2.5rem', color: 'var(--terracotta)', opacity: 0.25, lineHeight: 1, marginBottom: 14 }}>{step.num}</div>
+                <div style={{ fontFamily: 'Fraunces, serif', fontWeight: 700, fontSize: '2.5rem', color: 'var(--terracotta)', opacity: 0.35, lineHeight: 1, marginBottom: 14 }}>{step.num}</div>
                 <h3 style={{ fontFamily: 'Fraunces, serif', fontWeight: 600, fontSize: '1.15rem', color: 'var(--charcoal)', marginBottom: 10 }}>{step.title}</h3>
                 <p style={{ fontFamily: 'Epilogue, sans-serif', fontSize: '0.88rem', color: 'var(--charcoal-soft)', lineHeight: 1.6, marginBottom: 20 }}>{step.desc}</p>
                 <Link href={step.href} style={{ fontFamily: 'Epilogue, sans-serif', fontSize: '0.82rem', fontWeight: 600, color: 'var(--terracotta)', textDecoration: 'none' }}>

@@ -245,3 +245,24 @@ body::after {
 @media (max-width: 640px) {
   .hero-blob { display: none; }
 }
+
+/* ── How It Works: step connectors ───────────────────────── */
+@media (min-width: 720px) {
+  .how-it-works-grid::after {
+    content: '';
+    position: absolute;
+    top: 42px;
+    left: calc(33.33% + 20px);
+    right: calc(33.33% + 20px);
+    height: 1px;
+    background: repeating-linear-gradient(
+      to right,
+      rgba(196,98,45,0.25) 0px,
+      rgba(196,98,45,0.25) 6px,
+      transparent 6px,
+      transparent 14px
+    );
+    pointer-events: none;
+    z-index: 0;
+  }
+}
