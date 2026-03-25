@@ -68,6 +68,15 @@ export async function searchJobs(filters: Partial<JobFilters>): Promise<Job[]> {
     results = results.filter(isHighSchoolFriendly);
   }
 
+  // Open only filter (excludes jobs with a past deadline; rolling = null is always open)
+  if (filters.openOnly === true) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    results = results.filter(
+      (j) => j.deadline === null || new Date(j.deadline) >= today
+    );
+  }
+
   // Sort
   const sort: JobSort = filters.sort ?? 'default';
   if (sort === 'deadline') {
