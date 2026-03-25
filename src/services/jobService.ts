@@ -73,7 +73,7 @@ export async function searchJobs(filters: Partial<JobFilters>): Promise<Job[]> {
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     results = results.filter(
-      (j) => j.deadline === null || new Date(j.deadline) >= today
+      (j) => j.deadline === null || new Date(j.deadline + 'T00:00:00') >= today
     );
   }
 
