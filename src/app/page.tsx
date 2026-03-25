@@ -27,9 +27,9 @@ export default async function HomePage() {
   return (
     <div>
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section style={{ maxWidth: 1160, margin: '0 auto', padding: '80px 24px 60px', position: 'relative' }}>
+      <section style={{ maxWidth: 1160, margin: '0 auto', padding: '80px 24px 60px', position: 'relative', overflowX: 'hidden' }}>
         {/* Decorative blob */}
-        <div style={{ position: 'absolute', top: 40, right: -60, width: 420, height: 420, borderRadius: '50%', background: 'radial-gradient(circle, rgba(196,98,45,0.08) 0%, transparent 70%)', pointerEvents: 'none', zIndex: 0 }} />
+        <div className="hero-blob" style={{ position: 'absolute', top: 40, right: -60, width: 420, height: 420, borderRadius: '50%', background: 'radial-gradient(circle, rgba(196,98,45,0.08) 0%, transparent 70%)', pointerEvents: 'none', zIndex: 0 }} />
 
         <div style={{ position: 'relative', zIndex: 1, maxWidth: 760 }}>
           {/* Eyebrow */}

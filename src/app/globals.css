@@ -240,3 +240,8 @@ body::after {
 @media (max-width: 640px) {
   .industry-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Hero blob: hide on mobile ────────────────────────── */
+@media (max-width: 640px) {
+  .hero-blob { display: none; }
+}
