@@ -266,3 +266,13 @@ body::after {
     z-index: 0;
   }
 }
+
+/* ── Industry card hover ──────────────────────────────────── */
+.industry-card {
+  transition: border-color 0.15s, transform 0.15s, background 0.15s;
+}
+.industry-card:hover {
+  border-color: rgba(196,98,45,0.4) !important;
+  transform: translateY(-2px);
+  background: rgba(196,98,45,0.04) !important;
+}
