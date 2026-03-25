@@ -164,7 +164,7 @@ export default async function HomePage() {
           .industry-card { transition: border-color 0.15s, transform 0.15s; }
           .industry-card:hover { border-color: rgba(196,98,45,0.4) !important; transform: translateY(-2px); }
         `}</style>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12 }}>
+        <div className="industry-grid" style={{ display: 'grid', gap: 12 }}>
           {INDUSTRY_META.map(({ industry, emoji, label }) => {
             const count = stats.byIndustry[industry] ?? 0;
             return (
