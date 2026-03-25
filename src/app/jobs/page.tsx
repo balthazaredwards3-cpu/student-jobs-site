@@ -17,6 +17,7 @@ const DEFAULT_FILTERS: JobFilters = {
   remote: 'all',
   paid: 'all',
   highSchool: 'all',
+  openOnly: 'all',
   sort: 'default',
 };
 
